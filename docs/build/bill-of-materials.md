@@ -2,7 +2,7 @@
 
 !!! note "This is a copy"
     The original is [BOM/README.md](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm/blob/main/BOM/README.md) in the robot's repository; this page is that
-    file as of 2026-11-17 (commit `4bfc335`), with the reference images shown inline. If a link is broken or a part
+    file as of 2026-12-01 (commit `bfa5555`), with the reference images shown inline. If a link is broken or a part
     is wrong, [open an issue](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm/issues/new) there, and the fix lands here with the next sync. If you would
     rather not source the parts yourself, the shop's [kits](index.md#kits) carry most of them: pick yours below,
     and each row says whether it is included.
@@ -44,7 +44,7 @@ Most items have links where you can buy the item. Many of them are affiliate lin
 | Name | Type | Quantity | Description | Link | ALT link | Reference Image |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Gearbox 20:1 | Nema 17 20:1 | 2 | EG precision planetary (amazon.de: MGL series) | [Link](https://www.omc-stepperonline.com/eg-series-planetary-gearbox-gear-ratio-20-1-backlash-20-arc-min-for-nema-17-stepper-motor-eg17-g20?tracking=6543849d6ff69) | [Alt Link](https://s.click.aliexpress.com/e/_oEhMNU5)<br>[amazon.de](https://www.amazon.de/dp/B0DZH424BW?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B0FHHW1F3K?tag=sourcerobotic-20) | ![stepper 20_1](../assets/bom/stepper_20_1.jpg){ width="120" } |
-| Gearbox 10:1 | Nema 17 10:1 | 1 | EG precision planetary (amazon.de: MG series) | [Link](https://www.omc-stepperonline.com/eg-series-planetary-gearbox-gear-ratio-10-1-backlash-15-arc-min-for-nema-17-stepper-motor-eg17-g10?tracking=6543849d6ff69) | [Alt Link](https://s.click.aliexpress.com/e/_oEhMNU5)<br>[amazon.de](https://www.amazon.de/dp/B0BPGV5N18?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B0FHHV22HD?tag=sourcerobotic-20) | ![stepper 10_1](../assets/bom/stepper_10_1.jpg){ width="120" } |
+| Gearbox 10:1 | Nema 17 10:1 | 1 | EG precision planetary | [Link](https://www.omc-stepperonline.com/eg-series-planetary-gearbox-gear-ratio-10-1-backlash-15-arc-min-for-nema-17-stepper-motor-eg17-g10?tracking=6543849d6ff69) | [Alt Link](https://s.click.aliexpress.com/e/_oEhMNU5)<br>[amazon.de](https://www.amazon.de/s?k=Nema+17+Planetary+Gear+10%3A1&i=industrial&tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B0FHHV22HD?tag=sourcerobotic-20) | ![stepper 10_1](../assets/bom/stepper_10_1.jpg){ width="120" } |
 
 
 ## Motors
@@ -124,11 +124,14 @@ Most items have links where you can buy the item. Many of them are affiliate lin
 
 ## Vacuum gripper
 
+!!! note
+    Any combination of suction cup and vacuum generator can work: the parts below are the ones we used. Choose what your build needs.
+
 | Name | Type | Quantity | Description | Link | ALT link | Reference Image |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Suction cup gripper | | 1 | | [Link](https://s.click.aliexpress.com/e/_c3bSPdVZ) | | ![Suction cup gripper](../assets/bom/Suction_cup_gripper.jpg){ width="120" } |
-| Vacuum generator | | 1 | | [Link](https://s.click.aliexpress.com/e/_c2zw8dHh) | | ![Vacuum generator](../assets/bom/Vacuum_generator.jpg){ width="120" } |
-| 4mm to 6mm coupler | | 1 | | [Link](https://s.click.aliexpress.com/e/_c3wvdY99) | | ![Pneumatic coupler 4 to 6 mm](../assets/bom/Pneumatic_coupler_4_to_6_mm.jpg){ width="120" } |
+| Suction cup gripper | | 1 | Spring buffered, threaded stem up to 12 mm (the holder's hole) | [Link](https://s.click.aliexpress.com/e/_c3bSPdVZ) | | ![Suction cup gripper](../assets/bom/Suction_cup_gripper.jpg){ width="120" } |
+| Vacuum generator | | 1 | Inline, push-in fittings for 6 mm tube | [Link](https://s.click.aliexpress.com/e/_c2zw8dHh) | | ![Vacuum generator](../assets/bom/Vacuum_generator.jpg){ width="120" } |
+| 4mm to 6mm coupler | | 1 | Push-in reducer, 4 mm to 6 mm tube | [Link](https://s.click.aliexpress.com/e/_c3wvdY99) | | ![Pneumatic coupler 4 to 6 mm](../assets/bom/Pneumatic_coupler_4_to_6_mm.jpg){ width="120" } |
 
 
 ## Small print bed modification
@@ -138,6 +141,6 @@ Most items have links where you can buy the item. Many of them are affiliate lin
 
 | Name | Type | Quantity | Description | Link | ALT link | Reference Image |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| J1 turret dowel pin | Dowel pin 4 x 18 mm | 3 | Solid cylindrical, stainless or hardened steel | [Link](https://www.aliexpress.com/item/1005009401701158.html) | | ![Dowel pin](../assets/bom/Dowel_pin.jpg){ width="120" } |
-| Upper arm dowel pin | Dowel pin 6 x 22 mm | 4 | Solid cylindrical, stainless or hardened steel | [Link](https://www.aliexpress.com/item/1005009401701158.html) | | ![Dowel pin](../assets/bom/Dowel_pin.jpg){ width="120" } |
+| J1 turret dowel pin | Dowel pin 4 x 18 mm | 3 | Solid cylindrical, stainless or hardened steel | [Link](https://s.click.aliexpress.com/e/_c4nKYqdJ) | | ![Dowel pin](../assets/bom/Dowel_pin.jpg){ width="120" } |
+| Upper arm dowel pin | Dowel pin 6 x 22 mm | 4 | Solid cylindrical, stainless or hardened steel | [Link](https://s.click.aliexpress.com/e/_c4nKYqdJ) | | ![Dowel pin](../assets/bom/Dowel_pin.jpg){ width="120" } |
 | Two part epoxy | Epoxy adhesive | 1 | 1:1 mix, slow setting | [Link](https://www.aliexpress.com/item/1005012397836514.html) | | |
