@@ -9584,8 +9584,7 @@ sends only a carriage return on Enter gets no answer.</p>
 </tr>
 </tbody>
 </table>
-<p>Every other name, including <code>#STATUS</code>, <code>#STEP1</code> to <code>#STEP6</code>, <code>#FLASH</code> and <code>#CAN</code>, is answered with <code>Unknown
-command</code>: the parser knows the names, but the firmware does nothing with them. <a href="#reference-test-firmware">Test firmware
+<p>Every other name, including <code>#STATUS</code>, <code>#STEP1</code> to <code>#STEP6</code>, <code>#FLASH</code> and <code>#CAN</code>, is answered with <code>Unknown command</code>: the parser knows the names, but the firmware does nothing with them. <a href="#reference-test-firmware">Test firmware
 commands</a> is the reference list.</p>
 <h2 id="board-09-test-firmware-testing-can">Testing <abbr title="Controller Area Network, the bus between the control board and the electric grippers">CAN</abbr><a class="headerlink" href="#board-09-test-firmware-testing-can" title="Permanent link">&para;</a></h2>
 <p><abbr title="Controller Area Network, the bus between the control board and the electric grippers">CAN</abbr> has its own test, next to the test firmware in the repository's <code>PAROL6 control board test code</code> folder and not
@@ -15875,8 +15874,7 @@ command stops them.</p>
 </table>
 <p>The parser (<code>SerialPacketParser.cpp</code>) also recognises <code>STATUS</code>, <code>STEP1</code> to <code>STEP6</code>, <code>INPUT</code>, <code>ESTOP</code>, <code>OUT1TOGGLE</code>,
 <code>OUT2TOGGLE</code>, <code>LED1TOGGLE</code>, <code>LED2TOGGLE</code>, <code>SUPPLYV</code>, <code>ONOFF</code>, <code>CAN</code> and <code>FLASH</code>, but <code>main.cpp</code> has no action for
-them (the <code>FLASH</code> test is commented out): each is answered with <code>Unknown command</code>. The driver report (<code>joint N
-Connection is: GOOD</code> or <code>BAD</code>, the currents and fault flags) is printed once, about three seconds after power-on,
+them (the <code>FLASH</code> test is commented out): each is answered with <code>Unknown command</code>. The driver report (<code>joint N Connection is: GOOD</code> or <code>BAD</code>, the currents and fault flags) is printed once, about three seconds after power-on,
 not on a command.</p></section></section></section>
                     <section class='print-page md-section' id='section-6' heading-number='6'>
                         <h1>Theory corner<a class='headerlink' href='#section-6' title='Permanent link'></a>
@@ -17733,6 +17731,8 @@ Robot models and pictures made from them: <a href="https://github.com/Source-Rob
       <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
       
         <script src="../js/print-site.js"></script>
+      
+        <script src="../javascripts/all-manuals.js"></script>
       
         <script src="../javascripts/mathjax.js"></script>
       
