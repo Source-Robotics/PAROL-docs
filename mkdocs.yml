@@ -240,6 +240,7 @@ extra_css:
   - stylesheets/extra.css
 
 extra_javascript:
+  - javascripts/all-manuals.js                       # search the other product manuals on request
   - javascripts/mathjax.js
   - javascripts/copy-markdown.js                       # the "Copy this page as Markdown" button
   - javascripts/joint-calculator.js                    # the joint units calculator on Drives, ratios and resolution
